@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vzor</title>
+<style>body{margin:0;background:#0D0D0F;color:#A6A6B0;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;display:grid;place-items:center;min-height:100vh}a{color:#FF9A3D}</style>
+<script>
+// The site of Vzor is /Vzor/ (the repository's name, the letter case counts). Links written as
+// /vzor/... (invites from the app up to 2.9.17, old pages) land here: sent on to the same page there.
+(function () {
+  var p = location.pathname, m = p.match(/^\/vzor(\/.*)?$/i);
+  if (m && p.indexOf('/Vzor') !== 0) location.replace('/Vzor' + (m[1] || '/') + location.search + location.hash);
+})();
+</script>
+</head>
+<body><p>Страница не найдена. Vzor здесь: <a href="/Vzor/">nanomolydev.github.io/Vzor</a></p></body>
+</html>
